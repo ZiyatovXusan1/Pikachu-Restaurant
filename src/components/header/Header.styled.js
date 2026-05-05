@@ -95,6 +95,9 @@ export const ItemsCont = styled.div`
     color: white;
     background: #1e1e2f;
     margin-top: 10px;
+    &:hover {
+      background-color: black;
+    }
   }
 `;
 export const ItemStyle = styled.div`

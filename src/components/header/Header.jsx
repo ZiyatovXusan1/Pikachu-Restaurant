@@ -143,6 +143,7 @@ function Header() {
                   <h2>${item.price}</h2>
                   <p>{item.count}</p>
                 </div>
+                
                 <button
                   onClick={() => {
                     setClickedItem((prev) => {
